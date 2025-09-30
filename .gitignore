@@ -1,0 +1,80 @@
+# ─────────────────────────────
+# OS / editor noise
+# ─────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ─────────────────────────────
+# Go artifacts
+# ─────────────────────────────
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.log
+*.prof
+coverage/
+cover.out
+bin/
+out/
+
+# ─────────────────────────────
+# Node / Vite / React
+# ─────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+.vite/
+dist/
+
+# If you’re building the SPA next to main.go (cmd/ui/web), ignore the build output.
+# Remove this line if you decide to commit built assets.
+cmd/ui/web/
+
+# If you ever use the root-level web/ (alternative layout), ignore that too.
+web/
+
+# ─────────────────────────────
+# Env & secrets (keep examples)
+# ─────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# ─────────────────────────────
+# Docker / containers
+# ─────────────────────────────
+*.tar
+*.img
+
+# ─────────────────────────────
+# Terraform (if/when you add infra/)
+# ─────────────────────────────
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ─────────────────────────────
+# Misc cache
+# ─────────────────────────────
+.cache/
+tmp/
+tmp-*/

@@ -1,0 +1,25 @@
+schema {
+    query: Query
+    subscription: Subscription
+}
+
+scalar Time
+
+type Telemetry {
+    feed: String!
+    value: Float!
+    ts: Time!
+}
+
+type Query {
+    # Latest value known to the gateway (from the background NATS projector).
+    latest(feed: String!): Telemetry
+    # Known feeds in cache (discovered by projector).
+    feeds: [String!]!
+}
+
+type Subscription {
+    # Live stream. Emits the latest cached value immediately (if present),
+    # then forwards new NATS messages for this feed.
+    telemetry(feed: String!): Telemetry!
+}
